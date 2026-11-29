@@ -21,7 +21,7 @@
                 "open_issues": 16,
                 "owner": "strasdat",
                 "repo": "Sophus",
-                "stars": 2472,
+                "stars": 2473,
                 "topics": [
                   "2d",
                   "3d",
@@ -56,10 +56,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T19:01:25Z",
-                "open_issues": 481,
+                "open_issues": 483,
                 "owner": "meta",
                 "repo": "folly",
-                "stars": 30570,
+                "stars": 30574,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:31:54.753Z"
@@ -80,7 +80,7 @@
                 "open_issues": 80,
                 "owner": "cameron314",
                 "repo": "concurrentqueue",
-                "stars": 12545,
+                "stars": 12547,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:31:54.753Z"
@@ -108,7 +108,7 @@
                 "open_issues": 45,
                 "owner": "ceres-solver",
                 "repo": "ceres-solver",
-                "stars": 4615,
+                "stars": 4618,
                 "topics": [
                   "bfgs",
                   "bundle-adjustment",
@@ -178,7 +178,7 @@
                 "open_issues": 42,
                 "owner": "OctoMap",
                 "repo": "octomap",
-                "stars": 2406,
+                "stars": 2405,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:31:54.753Z"
@@ -409,7 +409,7 @@
                 "open_issues": 122,
                 "owner": "raulmur",
                 "repo": "ORB_SLAM",
-                "stars": 1639,
+                "stars": 1638,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:31:54.753Z"
@@ -451,7 +451,7 @@
                 "open_issues": 193,
                 "owner": "uzh-rpg",
                 "repo": "rpg_svo",
-                "stars": 2239,
+                "stars": 2238,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:31:54.753Z"
@@ -517,11 +517,11 @@
                 "id": 22850110,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T18:26:23Z",
-                "open_issues": 585,
+                "last_commit": "2026-11-29T19:31:55Z",
+                "open_issues": 586,
                 "owner": "introlab",
                 "repo": "rtabmap",
-                "stars": 4129,
+                "stars": 4131,
                 "topics": [
                   "android",
                   "ios",
@@ -553,7 +553,7 @@
                 "open_issues": 806,
                 "owner": "raulmur",
                 "repo": "ORB_SLAM2",
-                "stars": 10282,
+                "stars": 10281,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:31:54.753Z"
@@ -599,7 +599,7 @@
                 "open_issues": 5,
                 "owner": "mp3guy",
                 "repo": "ElasticFusion",
-                "stars": 1933,
+                "stars": 1934,
                 "topics": [
                   "cuda",
                   "reconstruction",
@@ -631,7 +631,7 @@
                 "open_issues": 241,
                 "owner": "cartographer-project",
                 "repo": "cartographer",
-                "stars": 8023,
+                "stars": 8022,
                 "topics": [
                   "localization",
                   "mapping",
@@ -717,7 +717,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:09:18.311Z",
+    "last_updated": "2026-11-29T19:34:13.555Z",
     "original_repository_info": {
       "archived": false,
       "description": ":books: The list of vision-based SLAM / Visual Odometry open source, blogs, and papers",
